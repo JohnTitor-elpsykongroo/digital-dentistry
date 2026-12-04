@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>三维重建与数字口腔研发团队 · Demo 展示</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --border: #334155;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+    line-height: 1.5;
+    padding: 20px 16px 40px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  header {
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+    margin-bottom: 24px;
+  }
+  header h1 { font-size: 18px; font-weight: 700; letter-spacing: 0.03em; }
+  header p { font-size: 12px; color: var(--accent); margin-top: 4px; }
+
+  .demo-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 18px;
+  }
+  .demo-card video {
+    width: 100%;
+    display: block;
+    background: #000;
+  }
+  .demo-info { padding: 12px 14px; }
+  .demo-info h2 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .demo-info p { font-size: 12px; color: var(--muted); }
+
+  .contact-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 14px;
+    text-align: center;
+    margin-top: 24px;
+  }
+  .contact-card h3 { font-size: 14px; margin-bottom: 6px; }
+  .contact-card p { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+  .qr-wrap {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto 10px;
+    background: #fff;
+    padding: 6px;
+    border-radius: 8px;
+  }
+  .qr-wrap img { width: 100%; height: 100%; display: block; }
+  .tip { font-size: 11px; color: var(--accent); }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>三维重建与数字口腔研发团队</h1>
+    <p>3D Reconstruction · 3DGS · Digital Dentistry</p>
+  </header>
+
+  <!-- Demo 1 -->
+  <section class="demo-card">
+    <video src="demo1.mp4" controls playsinline webkit-playsinline preload="metadata"></video>
+    <div class="demo-info">
+      <h2>01 · 基于照片的牙齿三维重建</h2>
+      <p>结合统计参数化先验模型，仅通过常规影像即可恢复高完整度三维牙列几何形态。</p>
+    </div>
+  </section>
+
+  <!-- Demo 2 -->
+  <section class="demo-card">
+    <video src="demo2.mp4" controls playsinline webkit-playsinline preload="metadata"></video>
+    <div class="demo-info">
+      <h2>02 · 3DGS 高保真实时三维渲染</h2>
+      <p>基于 3D Gaussian Splatting 的高精度场景与细节重建，支持低延迟实时交互浏览。</p>
+    </div>
+  </section>
+
+  <!-- 底部微信建联 -->
+  <section class="contact-card">
+    <h3>产学研合作 / 横向项目对接</h3>
+    <p>支持口腔三维算法定制、模型轻量化与联合研发</p>
+    <div class="qr-wrap">
+      <!-- 替换为你的微信二维码图片 -->
+      <img src="wechat.png" alt="微信二维码">
+    </div>
+    <div class="tip">长按识别上方二维码添加微信</div>
+  </section>
+
+</body>
+</html>
