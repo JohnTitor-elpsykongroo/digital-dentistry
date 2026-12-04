@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>三维重建与数字口腔研发团队 · Demo 展示</title>
+<title>中科院长光所-数字中心-三维视觉团队</title>
 <style>
   :root {
     --bg: #0f172a;
@@ -26,7 +26,7 @@
   header {
     border-left: 3px solid var(--accent);
     padding-left: 12px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
   }
   header h1 { font-size: 18px; font-weight: 700; letter-spacing: 0.03em; }
   header p { font-size: 12px; color: var(--accent); margin-top: 4px; }
@@ -53,13 +53,12 @@
     border-radius: 10px;
     padding: 18px 14px;
     text-align: center;
-    margin-top: 24px;
   }
   .contact-card h3 { font-size: 14px; margin-bottom: 6px; }
   .contact-card p { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
   .qr-wrap {
-    width: 140px;
-    height: 140px;
+    width: 148px;
+    height: 148px;
     margin: 0 auto 10px;
     background: #fff;
     padding: 6px;
@@ -72,34 +71,32 @@
 <body>
 
   <header>
-    <h1>三维重建与数字口腔研发团队</h1>
+    <h1>中科院长光所-数字中心-三维视觉团队</h1>
     <p>3D Reconstruction · 3DGS · Digital Dentistry</p>
   </header>
 
-  <!-- Demo 1 -->
   <section class="demo-card">
-    <video src="demo1.mp4" controls playsinline webkit-playsinline preload="metadata"></video>
+    <video
+      src="./demo_mobile.mp4"
+      poster="./poster.jpg"
+      controls
+      playsinline
+      webkit-playsinline
+      x5-playsinline
+      x5-video-player-type="h5"
+      preload="metadata"
+    ></video>
     <div class="demo-info">
-      <h2>01 · 基于照片的牙齿三维重建</h2>
-      <p>结合统计参数化先验模型，仅通过常规影像即可恢复高完整度三维牙列几何形态。</p>
+      <h2>多视角口腔三维牙列重建演示</h2>
+      <p>结合参数化牙冠先验模型，从多视角照片重建 28 颗独立牙冠形态。</p>
     </div>
   </section>
 
-  <!-- Demo 2 -->
-  <section class="demo-card">
-    <video src="demo2.mp4" controls playsinline webkit-playsinline preload="metadata"></video>
-    <div class="demo-info">
-      <h2>02 · 3DGS 高保真实时三维渲染</h2>
-      <p>基于 3D Gaussian Splatting 的高精度场景与细节重建，支持低延迟实时交互浏览。</p>
-    </div>
-  </section>
-
-  <!-- 底部微信建联 -->
   <section class="contact-card">
     <h3>产学研合作 / 横向项目对接</h3>
-    <p>支持口腔三维算法定制、模型轻量化与联合研发</p>
+    <p>承接口腔三维重建、3DGS 高保真建模与几何算法定制落地</p>
     <div class="qr-wrap">
-      <img src="wechat.png" alt="微信二维码">
+      <img src="./wechat.png" alt="微信二维码">
     </div>
     <div class="tip">长按识别上方二维码添加微信</div>
   </section>
